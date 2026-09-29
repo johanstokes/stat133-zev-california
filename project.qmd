@@ -1,6 +1,6 @@
 ---
 title: Zero Emissions Vehicles in California
-author: Your Name Here
+author: Johan Stokes
 format: typst
 ---
 
