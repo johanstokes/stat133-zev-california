@@ -23,9 +23,9 @@ Write three different questions you are curious about that can be answered by in
 Save `New_ZEV_Sales_Last_updated_07-17-2026_ada.xlsx` in your repository's `data/` folder. Add code below to load the packages you need and import the County sheet as `zev`.
 
 ```{r}
-install.packages("readxl") # run this once to install the package
+# install.packages("readxl") # run this once to install the package
 library(readxl)
-zev <- read_excel("/Users/johanstokes/Downloads/New_ZEV_Sales_Last_updated_07-17-2026_ada.xlsx",
+zev <- read_excel("data/New_ZEV_Sales_Last_updated_07-17-2026_ada.xlsx",
   sheet = "County")
 ```
 
